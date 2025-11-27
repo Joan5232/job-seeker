@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: rgb(240, 240, 240);
+}
+
+header {
+    background-color: rgb(1, 1, 44);
+    padding: 20px;
+    color : white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+div.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 1px;
+    padding: 10px;
+    justify-content: space-between;
+}
+
+section.search-section {
+    padding: 50px;
+    background-color: rgb(1, 1, 44);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: column;
+    background-image: url('https://i.pinimg.com/originals/e5/c8/03/e5c803a1f390a8bfb5f45abd8a055ba5.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.search-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,50,0,75);
+}
+
+.search-div,
+.search-bar {
+    position: relative;
+}
+
+div.search-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div.search-bar svg {
+    position: absolute;
+    margin-right: 490px;
+    fill: rgb(27, 22, 22);
+}
+
+section.search-section h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    color: white;
+    justify-content: center;
+    flex-basis: auto;
+}
+
+section.search-section p {
+    font-size: 20px;
+    margin-bottom: 40px;
+    color: white;
+    font: 1em sans-serif;
+    
+}
+
+section.search-section input[type="text"] {
+    padding: 15px;
+    width: 400px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    background-color: rgb(39, 29, 29);
+}
+
+section.search-section button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(0, 123, 255);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+section.why-devjobs-section {
+    padding: 80px;
+    text-align: center;
+    background-color: rgb(1, 1, 44);
+}
+
+section.why-devjobs-section h3 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: white;
+    padding: 20px;
+}
+
+section.why-devjobs-section p {
+    font-size: 25px;
+    margin-bottom: 40px;
+    color: white;
+    font: 1em sans-serif;
+}
+
+div.features-section {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex: auto;
+    text-align: center;
+    padding: 15px;;
+}
+
+section.features-section-container {
+    padding: 80px;
+    background-color: rgb(1, 1, 44);
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+article.features-article {
+    background-color: rgb(127, 127, 146);
+    padding: 40px;
+    border-radius: 10px;
+    width: 300px;
+    color: white;
+    text-align: center;
+}
+
+article.features-article h5 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+
+article.features-article p {
+    font-size: 16px;
+    font: 1em sans-serif;
+}
+
+footer {
+    background-color: rgb(1, 1, 44);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
